@@ -112,7 +112,7 @@ def page(name, title, about, body):
     s = re.sub(r"<title>.*?</title>", f"<title>{escape(full, False)}</title>", s)
     s = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m[1] + escape(about), s); s = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m[1] + escape(full), s)
     s = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m[1] + escape(about), s); s = s.replace("https://quibbo.scsoftwarehq.com/\">\n<link rel=\"icon\"", f"{url}\">\n<link rel=\"icon\"")
-    s = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m[1] + url, s); s = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m[1] + url, s); s = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m[1] + URL + "assets/img/share.jpg?v=2", s)
+    s = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m[1] + url, s); s = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m[1] + url, s); s = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m[1] + URL + "assets/img/share.jpg?v=3", s)
     if not LIVE: s = s.replace('content="index, follow"', 'content="noindex, nofollow"')
     s = s.replace('<link rel="icon" href="./favicon-32.png"', '<link rel="icon" href="./favicon.svg" type="image/svg+xml">\n<link rel="icon" href="./favicon-32.png"', 1)
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Novaterra", "item": URL}] + ([] if name == "index.html" else [{"@type": "ListItem", "position": 2, "name": title, "item": url}])
