@@ -1,0 +1,26 @@
+/* Novaterra's own part: its blue, teal and violet, plain rows and real screenshots. Everything else comes from the shared sc.css and site.css */
+.nt { --brand: #22b8e6; --brand-2: #2f6bff; --brand-ink: #03121a; }
+.nt .eyebrow { background: none; color: var(--brand); -webkit-text-fill-color: currentColor; }
+.nt .btn--primary { background: #2f6bff; color: #fff; }
+.nt .btn--primary:hover { background: #1f58e6; }
+.nt .aurora span:nth-child(1) { background: #0a4fae; } .nt .aurora span:nth-child(2) { background: #1ba6a6; } .nt .aurora span:nth-child(3) { background: #5b45d6; }
+.nt .logo img { border-radius: 0; box-shadow: none; }
+.nt .p-id img { border-radius: 0; box-shadow: none; }
+.nt-shot { margin: 0; } .nt-shot img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line-2); box-shadow: var(--shadow); }
+.nt-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 15px; }
+.nt-hero { padding-block: clamp(40px, 6vw, 88px) var(--sp-3); }
+.nt-hero h1 { font-size: clamp(2.2rem, 1.4rem + 3.6vw, 4.2rem); letter-spacing: -.035em; max-width: 17ch; margin: 0; }
+.nt-hero .lead { max-width: 58ch; } .nt-hero .nt-shot { margin-top: var(--sp-3); }
+.nt-state { display: inline-block; margin: var(--sp-2) 0 0; padding: 10px 14px; border-left: 3px solid var(--brand); background: var(--surface); color: var(--text-2); }
+.nt-row { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 5vw, 72px); align-items: center; padding-block: var(--sp-3); }
+.nt-row + .nt-row { border-top: 1px solid var(--line); } .nt-row:nth-of-type(even) { grid-template-columns: 7fr 5fr; } .nt-row:nth-of-type(even) > div { order: 2; }
+.nt-row h2 { margin: 0 0 12px; } .nt-row p { color: var(--text-2); max-width: 52ch; }
+.nt-list { list-style: none; margin: var(--sp-2) 0 0; padding: 0; border-top: 1px solid var(--line); }
+.nt-list li { display: grid; grid-template-columns: minmax(150px, 3fr) 9fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); } .nt-list b { color: var(--text); } .nt-list span { color: var(--text-2); }
+.nt-body .nt-list { padding-left: 0; } .nt-body .nt-list li { margin: 0; }
+.nt-list a { color: var(--text); } .nt-page { padding-block: clamp(36px, 5vw, 72px); } .nt-page h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.2rem); letter-spacing: -.03em; margin: 0; max-width: 22ch; }
+.nt-body { max-width: 780px; } .nt-body h2 { margin: var(--sp-3) 0 10px; font-size: var(--fs-3); } .nt-body p, .nt-body li { color: var(--text-2); line-height: 1.65; } .nt-body ol, .nt-body ul { padding-left: 1.3em; } .nt-body li { margin: 8px 0; } .nt-body strong { color: var(--text); } .nt-body p a { color: var(--brand); }
+.nt-body .nt-shot { margin: var(--sp-2) 0; } .nt-body kbd { display: inline-block; padding: 1px 8px; border: 1px solid var(--line-2); border-bottom-width: 2px; border-radius: 5px; background: var(--surface); color: var(--text); font: 600 .9em/1.6 inherit; }
+.nt-body table { width: 100%; border-collapse: collapse; margin: 12px 0; } .nt-body td, .nt-body th { padding: 10px 12px 10px 0; text-align: left; border-bottom: 1px solid var(--line); color: var(--text-2); vertical-align: top; } .nt-body th { color: var(--text); }
+.nt-crumb { margin: 0 0 14px; color: var(--muted); font-size: 15px; } .nt-crumb a { color: var(--muted); }
+@media (max-width: 860px) { .nt-row, .nt-row:nth-of-type(even) { grid-template-columns: 1fr; } .nt-row:nth-of-type(even) > div { order: 0; } .nt-list li { grid-template-columns: 1fr; gap: 4px; } }
