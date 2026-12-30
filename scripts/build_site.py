@@ -120,7 +120,7 @@ def page(name, title, about, body):
         up = '<a href="./">Novaterra</a>' + (' / <a href="guides.html">How-tos</a>' if name in ("install-from-usb.html", "open-windows-installers.html", "keyboard-shortcuts.html") else "")
         body = f'<section class="nt-page"><div class="wrap"><p class="nt-crumb">{up}</p><h1>{title}</h1><div class="nt-body">{body}</div></div></section>'
     s = re.sub(r'<main id="main">.*?</main>', lambda m: f'<main id="main">{body}\n</main>', s, flags=re.S)
-    s = s.replace('<p class="legal-line">', f'<p class="legal-line">{NOTE}</p>\n    <p class="legal-line">', 1); s = s.replace("<li><a href=\"https://quibbo.scsoftwarehq.com/\" target=\"_blank\" rel=\"noopener\">Quibbo</a></li>", '<li><a href="https://quibbo.scsoftwarehq.com/" target="_blank" rel="noopener">Quibbo</a></li><li><a href="./">Novaterra</a></li>', 1)
+    s = s.replace('<p class="legal-line">', f'<p class="legal-line">{NOTE}</p>\n    <p class="legal-line">', 1); s = s.replace('<a href="https://novaterra.scsoftwarehq.com/">Novaterra</a></div></nav>', '<a href="https://novaterra.scsoftwarehq.com/" aria-current="page">Novaterra</a></div></nav>')
     s = s.replace('<h4>Legal</h4><ul>', '<h4>Legal</h4><ul><li><a href="privacy.html">Novaterra privacy</a></li>', 1)
     left = re.findall(r"quibbo(?!\.scsoftwarehq\.com/\" target|</a>)", re.sub(r"<script>.*?</script>", "", s, flags=re.S), re.I); assert not left, (name, left)
     assert "\u2014" not in body and "\u2013" not in body, name
